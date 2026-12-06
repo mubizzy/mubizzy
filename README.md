@@ -33,8 +33,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   47 mins               ████████████████████████░   96.43 %
-Prisma       1 min                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
